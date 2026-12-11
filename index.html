@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional portfolio of YOUR NAME">
+  <title>YOUR NAME | Portfolio</title>
+  <style>
+    :root { --navy:#172c46; --blue:#285b85; --ink:#263447; --muted:#536478; --pale:#f2f6fa; --line:#dce5ee; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); line-height:1.7; background:#fff; }
+    .wrap { width:min(100% - 48px, 940px); margin:auto; }
+    header { background:var(--navy); color:white; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:24px 0; border-bottom:1px solid #ffffff30; }
+    nav a { color:white; text-decoration:none; }
+    nav .brand { font-weight:700; letter-spacing:.02em; }
+    .nav-links { display:flex; gap:20px; flex-wrap:wrap; font-size:.9rem; }
+    .hero { padding:64px 0 76px; display:grid; grid-template-columns:1fr 200px; gap:45px; align-items:center; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; font-weight:700; color:#c0d5e7; }
+    h1 { margin:4px 0 10px; font-size:clamp(2.4rem,6vw,3.8rem); line-height:1.1; letter-spacing:-.04em; }
+    .subtitle { font-size:1.16rem; color:#d7e5f2; margin:0 0 16px; }
+    .hero p:not(.eyebrow):not(.subtitle) { max-width:580px; color:#e0eaf2; }
+    .photo { width:200px; height:200px; border-radius:50%; object-fit:cover; object-position:center; border:4px solid #ffffff60; background:#dbe6ef; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .button { display:inline-block; padding:10px 18px; border-radius:6px; font-weight:650; text-decoration:none; background:white; color:var(--navy); border:1px solid white; }
+    .button.secondary { background:transparent; color:white; border-color:#a4bfd5; }
+    a:hover { text-decoration:underline; }
+    a:focus-visible { outline:3px solid #e1a536; outline-offset:4px; }
+    main section { padding:36px 0; border-bottom:1px solid var(--line); }
+    h2 { color:var(--navy); margin:0 0 15px; font-size:1.65rem; letter-spacing:-.025em; }
+    h3 { margin:0; font-size:1.15rem; color:var(--navy); }
+    p { margin:0 0 12px; }
+    .details { color:var(--muted); font-size:.94rem; margin:3px 0 12px; }
+    .entry { background:var(--pale); border-left:4px solid var(--blue); padding:22px 24px; border-radius:0 8px 8px 0; }
+    ul { margin:12px 0 0; padding-left:20px; }
+    li + li { margin-top:7px; }
+    .skills { display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; }
+    .skills li { margin:0; padding:7px 13px; background:var(--pale); border:1px solid var(--line); border-radius:6px; font-size:.9rem; }
+    .contact { display:flex; flex-wrap:wrap; gap:12px 26px; }
+    .contact a { color:var(--blue); font-weight:600; overflow-wrap:anywhere; }
+    footer { padding:25px 0; color:var(--muted); font-size:.85rem; }
+    @media(max-width:600px) { .wrap{width:calc(100% - 36px);} .hero{grid-template-columns:1fr;gap:24px;padding:38px 0 46px;} .photo{width:145px;height:145px;grid-row:1;} .nav-links{gap:12px;} main section{padding:28px 0;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">YOUR NAME</a>
+        <div class="nav-links">
+          <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero" id="home">
+        <div>
+          <p class="eyebrow">Personal Portfolio</p>
+          <h1>YOUR NAME</h1>
+          <p class="subtitle">YOUR FIELD OF STUDY | YOUR PROFESSIONAL INTEREST</p>
+          <p>I am interested in applying my academic background and professional experience to meaningful real-world challenges.</p>
+          <div class="buttons">
+            <a class="button" href="resume.pdf" target="_blank" rel="noopener">View Résumé (PDF)</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <img class="photo" src="profile.jpg" alt="Portrait of YOUR NAME">
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a [YEAR OF STUDY] student at [UNIVERSITY] studying [DEGREE]. My experience at UCLA Health has provided me with an opportunity to develop my professional interests in [YOUR AREA OF INTEREST]. I am particularly interested in [YOUR CAREER GOALS OR INTERESTS].</p>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <h3>YOUR UNIVERSITY</h3>
+      <p>YOUR DEGREE AND MAJOR</p>
+      <p class="details">Expected graduation: MONTH YEAR</p>
+      <p>Relevant coursework: YOUR RELEVANT COURSES</p>
+    </section>
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <article class="entry">
+        <h3>UCLA Health</h3>
+        <p><strong>YOUR JOB TITLE</strong></p>
+        <p class="details">START DATE – END DATE OR PRESENT</p>
+        <ul>
+          <li>Describe a key responsibility from your role.</li>
+          <li>Describe a specific contribution, project, or accomplishment.</li>
+          <li>Describe the skills or tools you used in your work.</li>
+        </ul>
+      </article>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>YOUR SKILL 1</li><li>YOUR SKILL 2</li><li>YOUR SKILL 3</li><li>YOUR SKILL 4</li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Feel free to reach out regarding professional opportunities or collaborations.</p>
+      <div class="contact">
+        <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        <!-- Replace the LinkedIn and GitHub URLs with your own, or remove these links. -->
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">LinkedIn</a>
+        <a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">&copy; 2026 YOUR NAME</footer>
+</body>
+</html>
